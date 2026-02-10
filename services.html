@@ -1,0 +1,148 @@
+<!-- =========================
+  services.html (COMPLETE)
+  Put this as: services.html
+========================= -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="4RMTECH services. Phone repair, laptop and desktop repair, upgrades, software installation, and parts." />
+  <title>4RMTECH | Services</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html" aria-label="4RMTECH Home">
+          <img class="brand-logo" src="assets/img/logo-4rmtech.png" alt="4RMTECH Logo">
+          <div class="brand-title">
+            <strong>4RMTECH</strong>
+            <span>Gadget Shop & Repair Services</span>
+          </div>
+        </a>
+
+        <div class="nav-actions">
+          <nav class="nav-links" aria-label="Primary">
+            <a href="index.html">Home</a>
+            <a href="services.html" aria-current="page">Services</a>
+            <a href="index.html#contact">Contact</a>
+          </nav>
+
+          <a class="btn btn-ghost desktop-only" data-phone="09424602223" href="tel:">Call</a>
+          <a class="btn btn-primary desktop-only" href="https://m.me/RyanV4RMTECHGadgetsShop" target="_blank" rel="noreferrer">Message Us</a>
+
+          <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobilePanel" aria-label="Open menu">
+            <span class="dots" aria-hidden="true">⋯</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-panel" id="mobilePanel">
+        <div class="mobile-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="index.html#contact">Contact</a>
+          <a data-phone="09424602223" href="tel:">Call</a>
+          <a href="https://m.me/RyanV4RMTECHGadgetsShop" target="_blank" rel="noreferrer">Message Us</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section alt">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Services</h2>
+            <p>Main branch at eMall Cebu. Message your device model and issue for a quick quote.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="icon">📱</div>
+            <h3>Phone Repair</h3>
+            <p>Screen replacement, battery issues, charging port, speaker, mic, troubleshooting.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">💻</div>
+            <h3>Laptop Repair</h3>
+            <p>Keyboard, LCD checks, hinge issues, OS reinstall, tune up, cleaning.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">🖥️</div>
+            <h3>Desktop Repair</h3>
+            <p>Diagnostics, parts replacement, upgrades, troubleshooting, basic builds support.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">🧰</div>
+            <h3>Upgrades</h3>
+            <p>SSD, RAM, storage expansion, maintenance, performance optimization.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">🛡️</div>
+            <h3>Software Installation</h3>
+            <p>Windows setup, drivers, office apps, essential tools.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">🧩</div>
+            <h3>Parts and Accessories</h3>
+            <p>Computer parts, accessories, chargers, cables, adapters, peripherals.</p>
+          </div>
+        </div>
+
+        <div class="cta card" style="margin-top:14px;">
+          <h3 style="margin:0 0 8px;">Need help choosing the right service?</h3>
+          <p style="margin:0; color: var(--muted); font-weight:800;">
+            Message your device model and issue. We will reply with recommended steps and a quick quote.
+          </p>
+          <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn btn-primary" href="https://m.me/RyanV4RMTECHGadgetsShop" target="_blank" rel="noreferrer">Message Now</a>
+            <a class="btn btn-secondary" data-phone="09424602223" href="tel:">Call Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="foot">
+          <strong>4RMTECH Gadgets Shop & Repair Services</strong>
+          <p>Sanciangko Street, 3rd Floor eMall 2, Cebu City 6000. Open daily, 09:00 AM to 08:00 PM.</p>
+        </div>
+
+        <div class="foot">
+          <strong>Quick Links</strong>
+          <div class="foot-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="index.html#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <p style="margin:16px 0 0; color: rgba(247,248,247,.65); font-weight:800; font-size:12.5px;">
+        © <span id="year"></span> 4RMTECH. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
